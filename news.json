@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18 23:41:05",
+  "updatedAt": "2026-12-19 00:40:46",
   "items": [
     {
       "id": "hk01-7cc01ee1b1",
@@ -862,6 +862,16 @@
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNFB4MnQ4eF8yNmdwWmFoUGR4OFd4bktKSWtBMTFuaHM1YmpLLVZIVmp2VGVSbkkzQjZQSHZDSUlucGU5Nk9ZVHZJOTZoNHplZnJ2UUVLMXh3Y0pLUTVmc3p2OHpxRUFmcFZUM3I3azg0bDlZbWlmUkdtSDY5MXFrSTVLaGVkUWFnbVRMQ1ZJbnl3S0JFd2pVd0RGM09Pb3I5LVFCcW1uRXhsNFRJOWNNbHBUckRObEdlclI0REdlYnFsTWVqeGRZdS1NWjd6ZFdJWHJwNFJsWEJ5eGtXVnc?oc=5"
     },
     {
+      "id": "singtao-f987786478",
+      "outletId": "singtao",
+      "title": "香港仔開業14年！惠康超市富嘉分店結業 街坊嘆：執咗就冇咁就腳",
+      "summary": "香港仔開業14年！惠康超市富嘉分店結業 街坊嘆：執咗就冇咁就腳 星島頭條",
+      "category": "突發／社會",
+      "publishedAt": "2026-10-06 15:00",
+      "timestamp": 1791270000000,
+      "url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxPQTBRNEJGZTJjcnhvTXFMUlZZWWRhekRobkdpeWpUM1ZRcDBhemtDb1RTbFlSa1F4MTFSWTVGX3ZMMmIxSnYtRXdwaC1ORFBwU2ZzQTVWQ18zaXNlU3pSM0NNQ2NoeG9fZnlQanJZYmlHNUpfSnp3ZHFPNVFZOUl2Z01FVW9HNmtsdDZZRHpYbVkxcmFmbWxYUUh1N3lHcTVGMVpZSlV2WjB4OFdrNXZHSmMxV0x2RDhNYW5lVzZfb202SDNfWU5JcmNycVZTUzVhbFhScUF6Mk1TLUlSaXpManZCUnVOZWMzYmktZUpOQWFSeC12RXZhc3ZHNXoyY0tfWVR1ZlI1Z1VnYk42VWhHYzBscGNSQm1WdXdOQnU4NUd6NWs4UWJIenkyME5jQXc3eXQ1UGhEd0JudzVUN3A5MzNzSktnMFhYMzZpY2hBT2E0TjNXNl9RNW1pZlloeVVkZllkWGZkTVpad3RFQ0VkU1RjdzkwNURRZUFFMHhVRlIwdTF2RGFEYm9BaVlRS2VFR2dr?oc=5"
+    },
+    {
       "id": "oncc-8b5bfc2a22",
       "outletId": "oncc",
       "title": "香港仔華富道隧道貨車吊臂未收好 撞毀路燈車頭升起被困",
@@ -1490,16 +1500,6 @@
       "publishedAt": "2026-03-26 18:00",
       "timestamp": 1774519200000,
       "url": "https://news.rthk.hk/rthk/ch/news-programmes/this-episode.htm?cmsid=89&episode_id=1088240&livetime=20260326000000"
-    },
-    {
-      "id": "singtao-109d4b46b1",
-      "outletId": "singtao",
-      "title": "遊艇經濟︱擬以「片區」發展香港仔避風塘擴建部分發展局指反應熱烈接8份意向書業界倡效外國發展「跳島遊」",
-      "summary": "遊艇經濟︱擬以「片區」發展香港仔避風塘擴建部分發展局指反應熱烈接8份意向書業界倡效外國發展「跳島遊」 星島頭條",
-      "category": "基建／規劃",
-      "publishedAt": "2026-03-26 15:00",
-      "timestamp": 1774508400000,
-      "url": "https://news.google.com/rss/articles/CBMi6wRBVV95cUxORnIwNjFFUmMwQTctbmxXaE5oZUJKbmt6aDFZak80MjRqUnF0Z0NZWmU1RnBUWkxsWEpfOWFTMjB3MmpaSm5venZpNHVKQVhETlcwZUNMTmszYzE2YVBveVJmNTVmTW5yTHM2NDdEbF9QQ09QS3Atcm03X0pHbnpVWU5vdmM4RE9aLXpuVEdpRXBESU9LTnpxQ3VJVXEwdWh6dWZrMEU4TlFXWjgtVjFnTl9NZllQb2RLaGUwNkk1REgxTnhKbnBRdzZJWlVVMGM3VkxLM19oWmhBV01tS0p0UFpkbWpqd0tfTXBZUlFzWExTc0JmMFlrVzhqYVBzWTdqc2xqYUhwMDAtVHBwTFJCRUhMZ05MVGZfZFpvS0RsWG9oODZuMG9SQnhJSExYTXQyck5BZjRuaW1mNk5PdXpQTENia3lWbmpTRWRFeE5ReTRsaWNxWC1rdmN5a2V4cG5UdFhDZUV4bERVemRrdU1fOVFDakZxTXV1WGNfakcwSERrYjFHa1c2SVlIa0stVzlqSnNCcEdzdW9DcExpbURkRmMwY1kzaXR4VVNJZHNOLTZQbFd2WGgzeGRxbVFlX2c1Y1RRVWRZekVSSFFFYVpzZWQtZkx4WEI3S200OU5fWUY1ekdVUWh0aHJ2dDQ3dGstaTI1clltSG9SS09Kdk9nTGVXdXhQWXVtN09KdkVRdEpIcXpHMWFlMHZyOVBSNFMtNmpYTG0zQ3cxaUE4cko5M1hRSUM4b0JGcnZTazNBVEdyUU5ZUTgxNTZjamdGM09QNVlUUlBwUjNJZkZWTFktM0hJSDZ5a1JrUmhn?oc=5"
     }
   ]
 }
