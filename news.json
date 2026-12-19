@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-19 23:36:40",
+  "updatedAt": "2026-12-20 00:40:00",
   "items": [
+    {
+      "id": "hk01-6f4f78aea8",
+      "outletId": "hk01",
+      "title": "寒冷天氣警告生效下 香港仔老翁搭的士暈倒 昏迷送院不治",
+      "summary": "寒冷天氣警告生效下 香港仔老翁搭的士暈倒 昏迷送院不治 香港01",
+      "category": "突發／社會",
+      "publishedAt": "2026-12-20 00:12",
+      "timestamp": 1797696744000,
+      "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxPZ3YtOGhkN2RyRFI5VHJjbnNHRzJlOXVkMEFmX19tZmtoSGhLeE9BdVZhNGk4T2Y3d2VpYXh3N1RWZmZ0MFNGcEd6VE9rNmsxVkZuZ2R0d0Z0MUJPN2xpSlVVREtSVmREb1VFZzVyRUV6X1N3VTA0dVI0eENSMFFQMEdYRHVRMmIwSjhKTDc5ckVxX2dKajFzejJpY1lGT3ZzUm56QWlnX0gxTXNudXNQYWNBT3daWUlhSjhtT2JIU29oelIxZ2NwRFQzY0FFNHg3QjNMNWVOaV9kZjdoUFBEWGlhOWFfb0xmTGEtblhZUHFzOFUyQmFLaFdjaXFEeHo5MndkRk1zckVfUTFBZ3ZHNkNhS3NERWxFOG96QzZXNnhqaHZmWm9qTjZiVVNVejZQVWN1LXVFdFNyb2tnWndzQ0N3bk9Zc3VZQWU4RUN3QXhEQlJaUnhWMnR5eHFLQnhCZkxLVmpZT29pMUR5bUxJbkJYaFJwdWU2cldodXN1U3RRMWVBS0hrTUZ1Vjc?oc=5"
+    },
     {
       "id": "rthk-9f47f466be",
       "outletId": "rthk",
@@ -1490,16 +1500,6 @@
       "publishedAt": "2026-05-24 15:00",
       "timestamp": 1779606000000,
       "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxQcXBaSTZpNjRTakhBRXlmS0NDd3FOblBOVFd6aGhoX0h1V3I1ZGZEc1NJcl85MDEtSE1xa091cjhpWHJaeGxYZGcwYTN3bVBsVU12TnBkN1Z1Q2d2VnhjV0FpcUFEWURXamhMNGdyZEs3VF93NVF1Wks1QU9rSXdpLXlzYkQxbXJUODd5Y3R0RmlvV0pUdTFHVnQtNEkzb1JiQWFMZy16QXpMOVJyWnNNbjdWRjRDemJGVjNDU0w1MFZOY0V2MUVGTjlGNFB5Z1BBOXpua2NWQ0dtRWEzeXJ3a182Mmt0OFFSRE9OOEthVTF1enVPeVdnRFE5Z0xJSzc2aTZWRjJxMUg1Z0lSek1VcG5sVkpIOHNjREZWcTBQTzVuSUtJTlVvM0lPazJYTXJ4aTc3Y2pQSW14aGFrQ3RtcGpqT0xRWlZrSmV5ZnpxQ2l1UWY0anY0R19aZ1N2UC1jTUttXzZpcU9ySC1CQnNfRThRS2tzTVFYWUEzSUdwVy1zejBnWEs4M1NwWWtkbndsVEg2MEZEWlRGcUpNZTBaTnhMZHlObjBGazNGaTFEUHdfVHd3?oc=5"
-    },
-    {
-      "id": "hk01-03296c5846",
-      "outletId": "hk01",
-      "title": "運輸署「交通管理平台」香港仔設試點 可預測交通變化、識別瓶頸",
-      "summary": "運輸署「交通管理平台」香港仔設試點 可預測交通變化、識別瓶頸 香港01",
-      "category": "交通",
-      "publishedAt": "2026-05-24 15:00",
-      "timestamp": 1779606000000,
-      "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxPZlltYzBFX200Mkp3MFhUY3ljYUdZdVJ0T1B3YWJtTlNFWkhiOV9CUENIUWRwakQwVDNOTlBNVjlIbFc4c1JHSVR6UU1idl9vZ3Y0TVhERXpiQ0F5TVQ2NzNHMjE1blJaNFgzVGVBdU9jVFh1VGZ4TXFnNW0wLUZsZkliLWJKN3RBYkJDSTZuVl9CUVliX2pEcGdqVEZhVVo2U0I4RFFNTFlYcEpDYWtvMlNUMmg1RnVrX3k3eF9sMktCNld5Tld6RF8zLWlpMFRScDIyTzc5Ulk0cUtCUzNfR0M3d3dnMDhnRjRFWl9QVEVhemFlNlRPS1ZCQm9vaTRsdDRNSDNSWUZhLTdUdzIzNzJ6Y0JlNkVFNzhJQlZKQXpYN3BTMTYxTXV2VzRjT2doN2djdFZlQ3dPemtfd3gzSUNJY1FKVG5venliT2JZajA3ZzNmMXowLXpiek9rMXQyd0daUGd0YmVJMURKUmN2eUJlbUt6Z2VFcF96Nk5rUGNGSXRjSThNR2pIMHN6VWNlQnYzdDF3LXhReXJLcm1GWU0yZzRfU1BMU0h1R0xNNmJHaHM?oc=5"
     }
   ]
 }
