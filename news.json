@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-19 14:52:18",
+  "updatedAt": "2026-12-19 15:50:01",
   "items": [
+    {
+      "id": "rthk-9f47f466be",
+      "outletId": "rthk",
+      "title": "華貴邨華孝樓火警一度傳出爆炸聲　約10人疏散無人受傷",
+      "summary": "香港仔華貴邨華孝樓早上有單位發生火警，並傳出爆炸聲，初步調查指一部在睡房的抽濕機起火，無人受傷，約10人疏散。 警方早上10時50分接報，消防到場，早上約11時將火救熄。 編輯：任順熙",
+      "category": "突發／社會",
+      "publishedAt": "2026-12-19 15:32",
+      "timestamp": 1797665571000,
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882146-20261219.htm"
+    },
     {
       "id": "singtao-80848d684b",
       "outletId": "singtao",
@@ -1490,16 +1500,6 @@
       "publishedAt": "2026-05-21 15:00",
       "timestamp": 1779346800000,
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12YkQxNDdqVDZkOUdZYVZ5bV92dldhcFRkdE9FbFZSQVB2ZUlaTnh0Nkx2dUdBQ01PWHpMZ05ld1ZQZERERmpidDdJclZJaUVQcG1lbG55Um9QcjNOckxPUUlLMk5fems0Si05Qm95WQ?oc=5"
-    },
-    {
-      "id": "mingpao-1a2e0c53eb",
-      "outletId": "mingpao",
-      "title": "香港仔避風塘擴建申撥20億 新建兩堤可休憩 步道駁海洋公園 - 20260521 - 港聞",
-      "summary": "香港仔避風塘擴建申撥20億 新建兩堤可休憩 步道駁海洋公園 - 20260521 - 港聞 明報新聞網",
-      "category": "基建／規劃",
-      "publishedAt": "2026-05-21 15:00",
-      "timestamp": 1779346800000,
-      "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxPV0pzdGZ4a3ZKTUdTOWJHT2NKYTBDOVNwc0NYUGJkeDJDV29Ed1dQU1VDa05vZXVvT1NTSzlZUWgtVTNPWDlrQ1hpa1plUnl4ZzVzUFdHWUFkb25GVjQ4czhXRjRGLXRDWXFQMy1hQzE5Um43dWg0M1BxR3dWRjFWdS1XTnpWNklyTzVKTW9PeFdiWFVKMXRQVlBSeVZ1R0dnTDVwMnY0azdONF8yV3pmdHhqbEd3UkNtWUVTOERFNEFrRHVKTGJvUkFRd3Rtb19lZlJDend1YXRtMHJRdURYRkFGR01tUExrRGZ2QjV4eE81SEtpMjBfQ0pBanl5RkZvMGdYUGJ2Z2ZEWnZaWWE2S0k0UzVtNlc2X0NVNVZESk5VRGZobFh3SkstT0Zma1ViTDFNRktOM1MwWjRMX1g3WjBLMzM2RnZwNVNrQm9ISFU3Sm9nc042QWludmcyTU5DdkZNV1ZrUjlQVFhFSXRSU2dtYkpRRUJRUmM3NE16N3V1VUZ1NWJYUnhpc0RRVjNGSVREaFh6czBOdFM5MF90bmUxeE1jNEU1Zkxndy1ONGtGNGhGR3JfZXVCOHU4c1g5?oc=5"
     }
   ]
 }
