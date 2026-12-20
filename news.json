@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21 00:58:26",
+  "updatedAt": "2026-12-21 01:53:46",
   "items": [
     {
       "id": "oncc-9418b33792",
@@ -852,6 +852,16 @@
       "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxQRXVGbnhYd2psYWpvWUo2dWRNZ3ZnTHNiQWFMZ01pVEJvaEl1QlhmMjFyT2Q3UVhJd1kyeW52cUdnYmFoVjFlRFAtYXdMQzNpbExUb3E4SDRkcmxTeThrWkV6YjRJRzhuQ2xVeFB5TFh5eENkOXh4WGd0MFRfZnNDenZxbWxMQzIyQUxZY0pfQWVmQjNmeVBuZUpYdVQzX3E3YVJJMmQxSnI4R01nWjhVZWdHTmxKSjB5Zi1VSGdNTXUxVmhZQzNLZ3Rjc1pfc3duZXBrd05jcFBTa2pqQmJHcmFnRGhnSTlwdWxLcjFpaXJLMEFXN2ZWUVJ0eENSSHhXM3NvSy0zTmY0Zi1XLWdvMmo2b1Y1WEwyNURFWWZvMV9vRktwTnQyMi1TQXNJb3loUy00WUNWNk51aGs3dEtKTUstbk9pUjEwZ3dhVXRnTThEWThaOWkyS2ktZFRnMDJkV3J0SkROb0k3VWRsMXVhRXBJRXh0R1FoTExZbGUwc2NJdGl2aDN5LVRlMHdIVnBVaGhfUjZIN0hWNmRKMm4zSTRwaExBMk83cnhDeVdmMWpaVVZTNThNdVNRQW9xR1QyMjFxU2Rtc1U?oc=5"
     },
     {
+      "id": "now-3e59125e2e",
+      "outletId": "now",
+      "title": "香港仔兩工人外牆維修6米高吊臂平台墮下 頭部受傷送院治理",
+      "summary": "香港仔兩工人外牆維修6米高吊臂平台墮下 頭部受傷送院治理 Now 新聞",
+      "category": "突發／社會",
+      "publishedAt": "2026-10-29 15:00",
+      "timestamp": 1793257200000,
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GSDdTMFpaQ25ZaDU0XzdvSFhvSEVnUjBqcEhzcmFEbjd2VVVSbGptbGd1RWZOZ05wVURteWRUeVFDSTdaSzZYRnA3U2ZjalhwX2duOEVKN3dBTE8wMnNiVVln?oc=5"
+    },
+    {
       "id": "hk01-94e0186435",
       "outletId": "hk01",
       "title": "香港仔瀑布灣石灘男子岸邊漂浮 當場死亡",
@@ -1490,16 +1500,6 @@
       "publishedAt": "2026-07-06 15:00",
       "timestamp": 1783321200000,
       "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxOVUxqbnlFZ2RfalhORDdlUWw4ajNfQkJpSGZ3V29kamoyd215eWFjM3Z5bTZpZVQ3ZXdSRlI1UGVtU2NRZUlnYmNqQkp5MS1oeTVWMnNsNUZiNnJJcUdra2xicmVNd3lEYTJXaVRDMUxHT1c2QzNvbnUzT0NxR1JhSDZhVTJ6RWhHU21RVGxuRmFoTm1hWTg2N21Bc3QxSERGQXhiNV80WmNsT2E0OFBSWFFsNkNvalE5N21kMFB4a3Baa2Q3Ym5abDQ4TzQwQXhBS3ZRczRDdjJad1pVYk1rZUw0V1ZSaWlJX3M5Z244endOSGkxMmlGSnUwMEE5c0x1WS1TN1JPaDNyUl9IQXV5a3VsTW9sRzNDdnZDN0hOQUZZeThqY2xob05MQ1hGZm1uZFpFVEk3dzY5VkxuZFp1NWVTTVlkaW5rMjRPdmc0YXBza0tjMlUwRlFIekYtQ3NvdDhPaTh6Vkw1QVlHQnR2OEg4ZDJSUktZSEt0ZkJTNkpTMXltbTZtTFFCNUNJQ0xMdVFRTVRWbWlweXZQaENoUS1jb1ZWQQ?oc=5"
-    },
-    {
-      "id": "hk01-f936098e48",
-      "outletId": "hk01",
-      "title": "香港仔運動場32歲女跑步徑暈倒 昏迷送院搶救",
-      "summary": "香港仔運動場32歲女跑步徑暈倒 昏迷送院搶救 香港01",
-      "category": "突發／社會",
-      "publishedAt": "2026-07-06 15:00",
-      "timestamp": 1783321200000,
-      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNVWRSdDJxbm1NblBhcWFBNFZ5MnpLbVZSTjNMNDgtXzBWandBMFpDVDNzUzRLZHNIdVFaOTJXRHRndTJzMl9nUmcxQ1lDM1FtQ1ZNdzJHcV9ETTM2X0ZFT2ZpSFB0NFJtLWp0d21MZXJDWC1UR2ZGdTNCQ052MEhod0FhN1IyYmJVd3JVMWZPUkVyX3ZoMEIxc0ZQOGgwdnhBQUZvV0VKSEp1b2VwU0xkcUV4WTZZcFQ1MkdwWVp6TU03RnVXQW1nNm93R1U3Ui1PTnc4S1RCSU5xQkFkU3I0aWVZSThlbHA4QjVwM09QQ2JSR1I1cjBFcUltY1JpQUE3ZEZxOTJDNHEtZHU0YnNSVk9YVUdVQ3hhR25NSl83WGdKN0I5T3lmSkRIUmhrdUt0aGdSNmJmVnlGRFpWTGVUSEZhU2dVdw?oc=5"
     }
   ]
 }
