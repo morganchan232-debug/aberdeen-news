@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29 19:48:28",
+  "updatedAt": "2026-12-29 20:56:56",
   "items": [
     {
       "id": "oncc-a058f22fb1",
@@ -1392,6 +1392,16 @@
       "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxPNjVRN1ZQWjR1bmhhTFQ1M1Z3R0tSQTJ0MGp6akFJTGE0c1N6MTBfT3gtSTUzQUJGSGNaaXVlcTgySFg1TGRCdDNpdjd3a2pYSG5fTU1oU3YtcElnYVVsZi1CWVYzRDVuWFdUaWdpcXNSZVFVQlV3S05EdTVrYWIxVksyeTRUWThUREt5VTBLQWIxYnBxWnFoN1E2TmpHbWdyS2YwSjd0VktCOHBfNEthTnJCT3lrdU91SkxyTktxSlJkS1FMcUc5VTJGVHNkbU5DaFlfMjhiZlpnRTBvNWgybnRBSW42Q0xmNHJtR3JvVnpsckdZT3UxWVdpbEFpejdCOUE3TFE5QlZab3k4MnFDRndYc2djbjR2ZnktcWo4bXVVV1h3eWdoeW9HRkx3Ykw4Sjd5YmFZdjJfTHhjbzYxSU0zMkR2Wl9OVF9aODktTmVQZEF5eDdTMDNWLVVaQ2t2RVhDWlpydzBSVC05elh4T2dZVWktVUMxOF9OcHFRNDcyZFp4eGowZDVIRnl2ZHg3eHc?oc=5"
     },
     {
+      "id": "singtao-bde4ea764a",
+      "outletId": "singtao",
+      "title": "香港仔避風塘現「黑幫鬼油站」供應走私船 警方消防海關聯手 截4100升油拘貨車司機",
+      "summary": "香港仔避風塘現「黑幫鬼油站」供應走私船 警方消防海關聯手 截4100升油拘貨車司機 星島頭條",
+      "category": "基建／規劃",
+      "publishedAt": "2026-08-28 15:00",
+      "timestamp": 1787900400000,
+      "url": "https://news.google.com/rss/articles/CBMi8gNBVV95cUxPS1daZ3VXbUVUeTdOYjFYdGUzbVhLTy03VHREdEhaYTB4djN2LU9jcGx4dU5fMUFKMldUek01bVBpNnlBdXdGYlV0VG84Mk5adWlIY3pIYXdWTlpRMlhsVUd2cDIybVZvSlFURnRqZU10UV9KbXpvOVh3dU1mVXdZV05rZVJGTERVaDJ0b3NPODZ5UktEbXBka1E0cFM4UjR2S0ZJUVU2c2h2ME14cUU2cFljQ0xMSFRYbEowYUhsRmQ3dEJBczE0UUVaZThMVHZ6b2hGZjJLRm96eFh2VUZUaERrdFR2ZVlrN0drbG90enZtX19mRVpJQXNRdi1OWldIaEg1VHE3YW5VT3FQOEFvMzI3bjFhcUdEVWluOWtlejBrcTA5TzFzTC1sRkltbHpxbWNzR1NfbGJWdC1EMERPeXFHNklYazRNcW1fZk9WUkpCV3FhTTVSdTJINmNwa1pPaE1tOUtKRk11LVNHM0F2TzJTQjZDdlhaNmE1V2VVVWtoYU9rUzAwWFZZTUUwZGQ1Xzg4QnplTWlFaVJEbkJpdVFJSThXaTd1TkxWV1BkWUU2NHFYVDdheENocjlnOGptS1BneTZUUjk2WGpBMXVTYXRqOVpDanhxOGd3QkRRemw1MEVPMWMzdnlqN0VGeXV5TWc?oc=5"
+    },
+    {
       "id": "hk01-3924bc8af3",
       "outletId": "hk01",
       "title": "香港仔大道城巴與貨車相撞 4人輕傷送院",
@@ -1490,16 +1500,6 @@
       "publishedAt": "2026-07-17 15:00",
       "timestamp": 1784271600000,
       "url": "https://news.google.com/rss/articles/CBMinANBVV95cUxOV25mOERnLUp2NWIwVnJuMUhmQjA0dGJ2UkljMWVUTTJNVFZrc2RXQ1U3c3dfQ29saV9lWmVGckYxU04waXplb3BwY3VabmNPSk9NUXgwMUpCdW94Mkl1T3hxOFM0ZVpEZHRHaExUWl9wNkZUWFEyMzQ2RmhZWHNvZmYtMUNOV0FHX2R1NmlGNXVKRlhXckRvVFdnbU0zalNKWXlYOUlQRm1iaHRhaXM5MDZ6NUlEZFc2eExMdm9DZzV1YUVoWHMxTl83WFVqd3pqdDg4V2d4R1NOYWhEV1VrT05GSDJZY1dmMjh0WnBIaVJqbEtuWlhkQmhfU1Y4Y19HWnl1VG5mYXBocmZyZDU4cWVQcjluREhKVkFTek9ma2k4UGZ4SnIwN0xQeHJGYTU0SWNuZXUwSzZTeGgxOUZESDZqNldyR21qaE9PTE9JU1VNaVcyMk9EeVkzaXZVdi1pNjAxeV9vVUFaM25weUZ4cWpUVnZzRk10SWpJeWJlM0JOQ29aek5ObURGQmx0LWxrNFlQbnNxME9Cd2xC?oc=5"
-    },
-    {
-      "id": "hk01-9d21801df0",
-      "outletId": "hk01",
-      "title": "香港仔隧道巴士轉乘站7.26啟用 新路線往來港島東南設轉乘優惠",
-      "summary": "香港仔隧道巴士轉乘站7.26啟用 新路線往來港島東南設轉乘優惠 香港01",
-      "category": "交通",
-      "publishedAt": "2026-07-17 15:00",
-      "timestamp": 1784271600000,
-      "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxON0lzYVU4SDR6c3hmSXYwU01NQlctZUJHTm1OcldBUWVnM0ctTEVrX0lKM0NwWTlLZnFjVVhvM1pjZ3VFNGp1cXh6bTNMV2J1YWlHN2trT2ZPSjF5UFVIazhodmkxcF9RZzg1VEtpQWRyMk92cU5WLTBKX2RkWmdsV01DbUhTbXR1SXB0aWJtNXVfRS1qWVZUSFN1WW9wX1lUQmxwOVU0bWt2Z2VTWGFMMWpscE1OQVkzVjlUQ0pneUhCNHd2WnRSR25zTjBvdG9acW5LTTg3QmdfM0h4bHc3R0V2OUhHSVYtQU5aTWV0em5LSTFrMWhJZ3NCX25LUXJkLUFkQjVNblZKMUV3bTIwVk1kNTZJQWc1TTFWcjE0d2JWeEIwQzR1ZXg1a2FqcEVyUmZWYUdaM0FTQW9HdTlGd0pPYVBMUGpPTEVmYXh0cm9OWlBqQWktNk8zekExQUhxbzdGQVlRVEZUazdSc3ZubEFjY0tXOFRJX1kyRWxseEhOV05KcWR6WmxBdXVfN2FLMGsyY0RnNlkxTlYzLWdWMjdkNlBLRWFyRzgw?oc=5"
     }
   ]
 }
